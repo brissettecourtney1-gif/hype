@@ -3,7 +3,7 @@ col-md-4{color: blue;}
 .logo{ width: 30px; height: 30px;}
 col-md-4{ margin: 10px; padding: 10px; background-color:#86a7cd; color: black; font-family: "Impact, Haettenschweiler", 'Arial Narrow Bold', "sans-serif"; font-size: larger; text-align: center;}                              
  video{width: 259px; height: 250px;}                                   
-.img-fluid, .img-fluid-2 {width: 90px; height: 50px; display: block; margin: 10px, 10px;}
+.img-fluid, .img-fluid-2 {width: 40px; height: 50px; display: block; margin: 10px, 10px;}
 hero-visual{width: 30%; height: 30%; object-fit: cover; border-radius: 200px;}
   navbar-brand{width: 30px ; height: 30px;}
 .contact-form{height: 100px; width: 60%; margin: 20px auto; padding: 20px; background-image: url('images/Illustration5_Output_001.png'); border-radius: 10px; max-width: 600px;}
