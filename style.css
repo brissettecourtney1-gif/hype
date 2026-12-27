@@ -1,6 +1,6 @@
 body{background-color: blue; text-align: center; font-family: "Impact, Haettenschweiler", 'Arial Narrow Bold', "sans-serif"; font-size: larger; color: black;}
 col-md-4{color: blue;}
-.logo{ width: 30px;}                                    
+.logo{ width: 30px; height: 30px;}
 col-md-4{ margin: 10px; padding: 10px; background-color:#86a7cd; color: black; font-family: "Impact, Haettenschweiler", 'Arial Narrow Bold', "sans-serif"; font-size: larger; text-align: center;}                              
  video{width: 259px; height: 250px;}                                   
 .img-fluid, .img-fluid-2 {width: 90px; height: 50px; display: block; margin: 10px, 10px;}
